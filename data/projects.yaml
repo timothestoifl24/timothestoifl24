@@ -43,7 +43,7 @@
 
 - slug: nomina
   name: Nomina
-  one_line: "Authoritative DNS, forwarding and DNSSEC with a friendly admin panel." # from repo description; TODO: shorten if you like
+  one_line: "Authoritative DNS and forwarding with a friendly admin panel." # from repo description; TODO: shorten if you like
   category: Apps/Tools
   status: active # TODO: confirm (repo is public, not archived)
   featured: true

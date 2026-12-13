@@ -31,7 +31,7 @@
     <td width="50%" valign="top">
       <a href="https://nomina.timothestoifl24.dev/"><img src="site/public/previews/nomina.svg" alt="Nomina preview"></a>
       <h3><a href="https://github.com/timothestoifl24/nomina">Nomina</a></h3>
-      Authoritative DNS, forwarding and DNSSEC with a friendly admin panel.<br><br>
+      Authoritative DNS and forwarding with a friendly admin panel.<br><br>
       <code>Python</code> <code>Flask</code> <code>PowerDNS</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
   </tr>
