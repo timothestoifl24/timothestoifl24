@@ -40,3 +40,15 @@
   site: https://statora.timothestoifl24.dev/ # from repo homepage field (repo lists it as http://); TODO: confirm HTTPS works
   preview: previews/statora.svg # copied from statora/assets/social-preview.svg
   created: 2026-10-10 # date of the first commit; TODO: confirm
+
+- slug: nomina
+  name: Nomina
+  one_line: "Authoritative DNS, forwarding and DNSSEC with a friendly admin panel." # from repo description; TODO: shorten if you like
+  category: Apps/Tools
+  status: active # TODO: confirm (repo is public, not archived)
+  featured: true
+  stack: [Python, Flask, PowerDNS, PostgreSQL, Docker] # from webui/requirements.txt / compose.yml; TODO: confirm
+  repo: https://github.com/timothestoifl24/nomina
+  site: https://nomina.timothestoifl24.dev/ # from repo homepage field
+  preview: previews/nomina.svg # copied from nomina/branding/social-preview.svg
+  created: 2026-12-12 # date of the first commit; TODO: confirm
