@@ -26,7 +26,7 @@
   stack: [Python, FastAPI, SQLAlchemy, PostgreSQL, LDAP, Docker] # from requirements.txt / Dockerfile; TODO: confirm
   repo: https://github.com/timothestoifl24/bulk-mailer
   site: https://bulkmailer.timothestoifl24.dev/ # from repo homepage field (repo lists it as http://); TODO: confirm
-  preview: previews/bulk-mailer.svg
+  preview: previews/bulk-mailer.svg # copied from bulk-mailer/assets/social-preview.svg (b7f9199)
   created: 2026-08-13 # date of the first commit; TODO: confirm
 
 - slug: statora
@@ -38,7 +38,7 @@
   stack: [Python, FastAPI, PostgreSQL, Redis, Docker] # from pyproject.toml / Dockerfile; TODO: confirm
   repo: https://github.com/timothestoifl24/statora
   site: https://statora.timothestoifl24.dev/ # from repo homepage field (repo lists it as http://); TODO: confirm HTTPS works
-  preview: previews/statora.svg # copied from statora/assets/social-preview.svg
+  preview: previews/statora.svg # copied from statora/assets/social-preview.svg (73d54dd)
   created: 2026-10-10 # date of the first commit; TODO: confirm
 
 - slug: nomina
@@ -50,5 +50,5 @@
   stack: [Python, Flask, PowerDNS, PostgreSQL, Docker] # from webui/requirements.txt / compose.yml; TODO: confirm
   repo: https://github.com/timothestoifl24/nomina
   site: https://nomina.timothestoifl24.dev/ # from repo homepage field
-  preview: previews/nomina.svg # copied from nomina/branding/social-preview.svg
+  preview: previews/nomina.svg # copied from nomina/branding/social-preview.svg (bafe397)
   created: 2026-12-12 # date of the first commit; TODO: confirm
