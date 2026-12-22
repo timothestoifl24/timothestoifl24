@@ -32,7 +32,7 @@ case "${1:-}" in
     ;;
   dev)
     ensure_deps
-    node_run -it -p 5173:5173 "$NODE_IMAGE" npx vitepress dev site --host 0.0.0.0 --port 5173
+    node_run -it -p 127.0.0.1:5173:5173 "$NODE_IMAGE" npx vitepress dev site --host 0.0.0.0 --port 5173
     ;;
   build)
     ensure_deps
@@ -42,7 +42,7 @@ case "${1:-}" in
     ensure_deps
     node_run "$NODE_IMAGE" npm run build
     "$ENGINE" rm -f "$CONTAINER" >/dev/null 2>&1 || true
-    "$ENGINE" run -d --name "$CONTAINER" -p 4173:4173 -v "$PWD":/app:Z -w /app \
+    "$ENGINE" run -d --name "$CONTAINER" -p 127.0.0.1:4173:4173 -v "$PWD":/app:Z -w /app \
       "$NODE_IMAGE" npx vitepress preview site --host 0.0.0.0 --port 4173 >/dev/null
     echo "Serving the built site at http://localhost:4173 (container: $CONTAINER)"
     echo "Stop it with: scripts/dev.sh stop"
